@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102c25">
+<title>Merry Christmas, Manish Mama! 🎄</title>
+<style>
+:root{--forest:#102c25;--deep:#081c19;--sage:#a8b99b;--gold:#f5d58a;--cream:#fff7e8;--pink:#f5c9d5;--red:#c96f72}
+*{box-sizing:border-box}
+html{min-height:100%;background:var(--deep)}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 34%,#315347 0%,#18372f 36%,#0b211e 75%,#071714 100%);text-align:center}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.45;background:radial-gradient(circle at 15% 18%,#f9df9a55 0 1px,transparent 2px),radial-gradient(circle at 83% 27%,#fff4d855 0 1px,transparent 2px),radial-gradient(circle at 70% 75%,#f9df9a44 0 1px,transparent 2px);background-size:170px 190px,230px 210px,190px 240px}
+.forest-glow{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 70%,#e8c77c18,transparent 55%);z-index:0}
+header{position:relative;z-index:2;padding:34px 16px 0}
+.eyebrow{font:600 10px/1.5 Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#e6cf9b}
+h1{font-size:clamp(30px,5vw,55px);font-weight:normal;line-height:1.1;margin:12px 0;color:#fff3dc;text-shadow:0 2px 24px #f5d58a55}
+.subtitle{font-size:clamp(14px,2vw,18px);color:#e7dfcd;margin:0 auto;max-width:520px;line-height:1.6}
+.scene-wrap{position:relative;z-index:1;height:min(690px,76vh);min-height:510px;display:flex;align-items:center;justify-content:center;perspective:1100px;perspective-origin:50% 43%;margin:0 auto;overflow:visible}
+.halo{position:absolute;width:min(650px,90vw);height:min(650px,90vw);border-radius:50%;background:radial-gradient(circle,#e9c87918 0 28%,#e9c8790b 48%,transparent 70%);filter:blur(8px)}
+.scene{position:relative;width:360px;height:490px;transform-style:preserve-3d;animation:treeTurn 34s linear infinite;will-change:transform}
+@keyframes treeTurn{from{transform:rotateY(0deg)}to{transform:rotateY(360deg)}}
+.tree-core{position:absolute;inset:0;transform-style:preserve-3d}
+.star{position:absolute;z-index:8;left:50%;top:3px;transform:translateX(-50%) translateZ(5px);font-size:64px;color:#ffe6a0;text-shadow:0 0 10px #fff2bd,0 0 28px #f2c65e,0 0 55px #eabf62;animation:starPulse 2.8s ease-in-out infinite}
+@keyframes starPulse{50%{filter:brightness(1.35);text-shadow:0 0 20px white,0 0 45px #f2c65e}}
+.branch{position:absolute;left:50%;transform-style:preserve-3d;transform:translateX(-50%);filter:drop-shadow(0 9px 9px #061a16aa)}
+.branch .layer{position:absolute;left:50%;top:0;transform:translateX(-50%);width:0;height:0;border-left:var(--w) solid transparent;border-right:var(--w) solid transparent;border-bottom:var(--h) solid var(--green);border-radius:0 0 18px 18px}
+.branch .layer:after{content:"";position:absolute;left:calc(var(--w)*-.82);top:calc(var(--h)*.58);width:calc(var(--w)*1.64);height:16px;border-radius:50%;background:linear-gradient(90deg,#ffffff00,#d5e4c322,#ffffff00);filter:blur(5px)}
+.trunk{position:absolute;left:50%;top:390px;transform:translateX(-50%) translateZ(0);width:44px;height:80px;border-radius:9px;background:linear-gradient(90deg,#4a2c20,#96613d,#4a2c20);box-shadow:inset 7px 0 8px #ffffff19}
+.skirt{position:absolute;left:50%;top:438px;transform:translateX(-50%) rotateX(68deg);width:230px;height:90px;border-radius:50%;background:radial-gradient(ellipse,#d8bd83,#7d6240 68%,transparent 70%);opacity:.65}
+.light-string{position:absolute;left:50%;top:70px;width:2px;height:300px;transform-origin:top;background:transparent;transform-style:preserve-3d}
+.bulb{position:absolute;width:8px;height:8px;border-radius:50%;box-shadow:0 0 8px currentColor,0 0 16px currentColor;animation:twinkle 1.8s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.35;transform:scale(.65)}}
+.bauble{position:absolute;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff 0 5%,var(--c) 25%,#0005 100%);box-shadow:0 0 9px #fff5}
+.gift{position:absolute;width:43px;height:39px;padding:0;border:0;border-radius:0;background:transparent;backdrop-filter:none;letter-spacing:normal;transform-style:preserve-3d;cursor:pointer;z-index:10;transition:filter .4s;animation:giftFloat 3.5s ease-in-out infinite}
+.gift:hover{filter:drop-shadow(0 0 12px #ffe7a3)}
+@keyframes giftFloat{50%{margin-top:-6px}}
+.gift-box{position:absolute;inset:7px 0 0;background:var(--wrap);border-radius:4px;box-shadow:inset -5px -3px 0 #0002,0 5px 12px #061a1680}
+.gift-lid{position:absolute;left:-3px;top:3px;width:49px;height:10px;background:var(--wrap);border-radius:3px;box-shadow:0 2px 4px #0004}
+.gift-ribbon{position:absolute;left:19px;top:5px;width:6px;height:34px;background:var(--ribbon);z-index:2;box-shadow:0 0 2px #fff8}
+.gift-bow{position:absolute;left:13px;top:-5px;width:18px;height:12px;border:4px solid var(--ribbon);border-radius:90% 10% 90% 10%;transform:rotate(25deg);z-index:3}
+.gift-bow:after{content:"";position:absolute;width:14px;height:10px;border:4px solid var(--ribbon);border-radius:10% 90% 10% 90%;left:4px;top:-4px;transform:rotate(55deg)}
+.gift.front{filter:drop-shadow(0 0 13px #ffe6a0);z-index:30}
+.gift.front .gift-box{box-shadow:0 0 18px #ffdf8b,inset -5px -3px 0 #0002}
+.gift-number{position:absolute;inset:13px 0 auto;font:10px Arial,sans-serif;color:#fff;text-shadow:0 1px 3px #000;z-index:4;pointer-events:none}
+.floor-glow{position:absolute;bottom:3%;width:min(430px,90vw);height:55px;border-radius:50%;background:#e9c8791c;filter:blur(20px)}
+.instruction{position:relative;z-index:2;margin:-10px auto 26px;color:#e8dcbf;font:12px Arial,sans-serif;letter-spacing:.04em;padding:0 18px}
+.controls{position:relative;z-index:3;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:0 15px 34px}
+button{font:12px Arial,sans-serif;letter-spacing:.06em;color:#fff4dc;background:#ffffff12;border:1px solid #e9d49b66;border-radius:30px;padding:11px 17px;cursor:pointer;backdrop-filter:blur(8px);transition:.2s}
+button:hover{background:#ffffff25;transform:translateY(-2px)}
+button:focus-visible,.gift:focus-visible{outline:2px solid #ffe6a0;outline-offset:4px}
+footer{position:relative;z-index:2;padding:0 15px 28px;color:#b9c5b4;font-size:12px}
+.modal-backdrop{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:20px;background:#061713b8;backdrop-filter:blur(9px)}
+.modal-backdrop.show{display:flex;animation:fadeIn .25s ease}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.modal{position:relative;width:min(390px,100%);padding:36px 27px 32px;border:1px solid #f3d99b88;border-radius:22px;background:radial-gradient(circle at top,#fff8e9,#f1e4c9 72%);color:#34473b;box-shadow:0 20px 80px #0008;animation:pop .45s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(.65) rotate(-7deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+.modal .present{font-size:48px;margin-bottom:10px;display:inline-block;animation:unwrap .8s ease}
+@keyframes unwrap{50%{transform:rotate(15deg) scale(1.18)}}
+.modal h2{font-weight:normal;font-size:25px;margin:0 0 13px;color:#365342}
+.modal p{font-size:18px;line-height:1.55;margin:0}
+.close{position:absolute;right:13px;top:12px;border:0;color:#49604f;background:#49604f12;padding:7px 11px;font-size:18px}
+.snow{position:fixed;top:-15px;z-index:20;pointer-events:none;color:#fff;opacity:.8;text-shadow:0 0 7px #fff}
+@media(max-width:600px){header{padding-top:25px}.scene-wrap{height:570px;min-height:520px;perspective:850px}.scene{transform:scale(.82);animation:treeTurnMobile 40s linear infinite}@keyframes treeTurnMobile{from{transform:scale(.82) rotateY(0)}to{transform:scale(.82) rotateY(360deg)}}.instruction{line-height:1.5;margin-top:-6px}.star{font-size:58px}}
+@media(prefers-reduced-motion:reduce){.scene,.gift,.bulb,.star{animation:none!important}.modal{animation:none}}
+</style>
+</head>
+<body>
+<div class="forest-glow"></div>
+<header>
+  <div class="eyebrow">A little winter wonderland, made with love</div>
+  <h1>Merry Christmas, Manish Mama! 🎄❤️</h1>
+  <p class="subtitle">A little Christmas magic, and a few wishes for someone very special.</p>
+</header>
+<main>
+  <div class="scene-wrap" aria-label="A rotating three-dimensional Christmas tree decorated with nine clickable presents">
+    <div class="halo"></div>
+    <div class="scene" id="scene">
+      <div class="tree-core" id="treeCore">
+        <div class="star">✦</div>
+        <div class="trunk"></div><div class="skirt"></div>
+      </div>
+    </div>
+    <div class="floor-glow"></div>
+  </div>
+  <p class="instruction">✧ Rotate the tree, find a present and tap to unwrap a little wish! ✧</p>
+  <div class="controls">
+    <button id="rotateBtn" type="button">Ⅱ &nbsp; Pause rotation</button>
+    <button id="musicBtn" type="button" aria-pressed="false">♫ &nbsp; Christmas music: Off</button>
+  </div>
+</main>
+<footer>Wrapped in a little snow, and a whole lot of love. ✨</footer>
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="closeModal" aria-label="Close wish">×</button>
+    <div class="present">🎁</div>
+    <h2 id="modalTitle">A little wish for you</h2>
+    <p id="wishText"></p>
+  </div>
+</div>
+<script>
+(() => {
+  const core=document.getElementById('treeCore');
+  const scene=document.getElementById('scene');
+  const wishes=[
+    "May you always stay healthy, happy and surrounded by love.",
+    "May your pockets stay full and your worries stay tiny.",
+    "May success find you in every little thing you do.",
+    "May you never run out of reasons to smile.",
+    "May life surprise you with beautiful opportunities.",
+    "May your heart always remain as kind and wonderful as it is.",
+    "May you travel more, laugh louder and collect countless beautiful memories.",
+    "May all the happiness you give others find its way back to you.",
+    "And may you always know how much you are loved and appreciated."
+  ];
+  const palettes=[
+    ['#d8e4ce','#f5d58a'],['#e8bfc7','#fff0d2'],['#d8c8a7','#9eaf91'],
+    ['#c96f72','#f6dfb1'],['#b8c9d9','#fff0d2'],['#e6d8b8','#b77b78'],
+    ['#c4d4b9','#e8bfc7'],['#e8c7a2','#fff1d0'],['#d5b8cb','#f6dfb1']
+  ];
+  // Nine overlapping, rounded triangular tiers create the layered evergreen silhouette.
+  const tiers=[
+    {y:48,w:43,h:104,c:'#769879'},{y:89,w:67,h:118,c:'#64896d'},
+    {y:135,w:88,h:126,c:'#587f63'},{y:184,w:109,h:130,c:'#4e765a'},
+    {y:235,w:128,h:132,c:'#456e53'},{y:286,w:146,h:132,c:'#3e664c'}
+  ];
+  tiers.forEach((t,i)=>{
+    const branch=document.createElement('div');branch.className='branch';
+    branch.style.top=t.y+'px';branch.style.width='0';branch.style.height=t.h+'px';
+    // Several rotated layers give the tree volume from every viewing angle.
+    for(let j=0;j<3;j++){
+      const layer=document.createElement('div');layer.className='layer';
+      layer.style.setProperty('--w',(t.w*(1-j*.09))+'px');
+      layer.style.setProperty('--h',t.h+'px');
+      layer.style.setProperty('--green',j===0?t.c:(j===1?'#739273':'#365f49'));
+      layer.style.transform=`translateX(-50%) rotateY(${j*120}deg)`;
+      branch.appendChild(layer);
+    }
+    core.appendChild(branch);
+  });
+  // A subtle spiral of lights and baubles wraps around the full 3D tree.
+  for(let i=0;i<72;i++){
+    const a=i*137.5*Math.PI/180, y=77+(i/72)*315, radius=28+(i/72)*125;
+    const bulb=document.createElement('i');bulb.className='bulb';
+    bulb.style.left=`calc(50% + ${Math.cos(a)*radius}px)`;bulb.style.top=y+'px';
+    bulb.style.transform=`translateZ(${Math.sin(a)*radius}px)`;
+    bulb.style.color=['#ffe6a0','#fff4d8','#f5c9d5'][i%3];
+    bulb.style.animationDelay=(i%9)*-.21+'s';core.appendChild(bulb);
+  }
+  for(let i=0;i<27;i++){
+    const a=i*2.399, y=95+(i/27)*275, radius=30+(i/27)*112;
+    const ball=document.createElement('i');ball.className='bauble';
+    ball.style.left=`calc(50% + ${Math.cos(a)*radius}px)`;ball.style.top=y+'px';
+    ball.style.transform=`translateZ(${Math.sin(a)*radius}px)`;
+    ball.style.setProperty('--c',['#e9c879','#dba6b4','#c5d4bc','#d88b83'][i%4]);
+    core.appendChild(ball);
+  }
+  const giftPositions=[
+    [50,105,85],[22,170,105],[76,205,125],[39,260,145],[66,310,155],
+    [15,315,95],[84,130,65],[53,365,70],[31,220,35]
+  ];
+  const gifts=[];
+  giftPositions.forEach((p,i)=>{
+    const [x,y,z]=p, colors=palettes[i];
+    const g=document.createElement('button');g.type='button';g.className='gift';
+    g.setAttribute('aria-label',`Open Christmas wish ${i+1}`);
+    g.style.left=`calc(50% + ${x-50}px)`;g.style.top=y+'px';
+    g.style.transform=`translateZ(${z}px) rotateY(${(i%3-1)*9}deg)`;
+    g.style.setProperty('--wrap',colors[0]);g.style.setProperty('--ribbon',colors[1]);
+    g.style.animationDelay=(i*.31)+'s';
+    g.innerHTML='<span class="gift-box"></span><span class="gift-lid"></span><span class="gift-ribbon"></span><span class="gift-bow"></span><span class="gift-number">'+(i+1)+'</span>';
+    g.addEventListener('click',()=>openWish(i));
+    core.appendChild(g);gifts.push({el:g,x,y,z});
+  });
+  // Keep the present nearest the viewer subtly highlighted, in sync with the tree's rotation.
+  let paused=false,angle=0,last=performance.now();
+  function animate(now){
+    const dt=Math.min((now-last)/1000,.05);last=now;
+    if(!paused) angle=(angle+dt*360/34)%360;
+    gifts.forEach((gift,i)=>{
+      const a=(angle+((i*39)%360))*Math.PI/180;
+      const facing=(Math.cos(a)+1)/2;
+      const scale=.78+facing*.48;
+      gift.el.style.scale=scale.toFixed(3);
+      gift.el.classList.toggle('front',facing>.94);
+      gift.el.style.filter=facing>.94?'drop-shadow(0 0 13px #ffe6a0)':'';
+    });
+    requestAnimationFrame(animate);
+  }
+  requestAnimationFrame(animate);
+  document.getElementById('rotateBtn').addEventListener('click',e=>{
+    paused=!paused;e.currentTarget.textContent=paused?'▶  Resume rotation':'Ⅱ  Pause rotation';
+  });
+  const backdrop=document.getElementById('modalBackdrop'),wishText=document.getElementById('wishText');
+  function openWish(i){wishText.textContent=wishes[i];backdrop.classList.add('show');document.getElementById('closeModal').focus()}
+  function closeWish(){backdrop.classList.remove('show')}
+  document.getElementById('closeModal').addEventListener('click',closeWish);
+  backdrop.addEventListener('click',e=>{if(e.target===backdrop)closeWish()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWish()});
+  // Lightweight, locally generated chime bed. Starts only after the visitor opts in.
+  let audioCtx=null,musicTimer=null,musicOn=false,noteIndex=0;
+  const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46];
+  function chime(){
+    if(!musicOn||!audioCtx)return;
+    const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+    osc.type='sine';osc.frequency.value=notes[noteIndex++%notes.length];
+    gain.gain.setValueAtTime(.0001,audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(.035,audioCtx.currentTime+.04);
+    gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.8);
+    osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.85);
+  }
+  document.getElementById('musicBtn').addEventListener('click',async e=>{
+    musicOn=!musicOn;
+    if(musicOn){
+      const AC=window.AudioContext||window.webkitAudioContext;
+      if(AC){audioCtx=audioCtx||new AC();if(audioCtx.state==='suspended')await audioCtx.resume();chime();musicTimer=setInterval(chime,650)}
+      else musicOn=false;
+    }else{clearInterval(musicTimer);musicTimer=null}
+    e.currentTarget.textContent=musicOn?'♫  Christmas music: On':'♫  Christmas music: Off';
+    e.currentTarget.setAttribute('aria-pressed',String(musicOn));
+  });
+  // Snow is intentionally capped for smoothness on phones.
+  const snowCount=window.matchMedia('(max-width:600px)').matches?34:58;
+  for(let i=0;i<snowCount;i++){
+    const flake=document.createElement('span');flake.className='snow';flake.textContent=Math.random()>.72?'✧':'•';
+    const size=4+Math.random()*8,duration=8+Math.random()*14;
+    flake.style.left=Math.random()*100+'vw';flake.style.fontSize=size+'px';
+    flake.style.opacity=(.25+Math.random()*.65).toFixed(2);
+    flake.style.animation=`snowfall ${duration}s ${-Math.random()*duration}s linear infinite`;
+    flake.style.setProperty('--drift',(Math.random()*100-50)+'px');
+    document.body.appendChild(flake);
+  }
+  const snowStyle=document.createElement('style');
+  snowStyle.textContent='@keyframes snowfall{from{transform:translate3d(0,-20px,0)}to{transform:translate3d(var(--drift),110vh,0)}}';
+  document.head.appendChild(snowStyle);
+})();
+</script>
+</body>
+</html>
